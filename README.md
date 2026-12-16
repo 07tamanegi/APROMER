@@ -3,6 +3,8 @@ Arduino製EEPROM用ROMライターのソフトウェアです。
 
 [MEEPROMMER](https://github.com/mkeller0815/MEEPROMMER)のハードウェアとArduino Nanoを前提として設計されています
 
+AT28C64Bでのみ動作確認をとっています
+
 ## 使い方
 ### 1.動作確認
 Arduino IDEでromwriter.inoを開き、Arduinoに書き込みます
