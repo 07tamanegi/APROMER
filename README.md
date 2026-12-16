@@ -3,7 +3,7 @@ Arduino製EEPROM用ROMライターのソフトウェアです。
 
 [MEEPROMMER](https://github.com/mkeller0815/MEEPROMMER)のハードウェアとArduino Nanoを前提として設計されています
 
-AT28C64Bでのみ動作確認をとっています
+AT28C64用ですがPythonの`assert len(data) <= 8192`を`32768`に変えればAT28C256でも動くはずです(未検証)
 
 ## 使い方
 ### 1.動作確認
